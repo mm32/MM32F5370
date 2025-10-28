@@ -1,0 +1,752 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<ProjectWorkspace xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="project_mpw.xsd">
+
+  <SchemaVersion>1.0</SchemaVersion>
+
+  <Header>### uVision Project, (C) Keil Software</Header>
+
+  <WorkspaceName>F:\MM32F5370\Samples\LibSamples\LibSamples_WorkSpace.uvmpw</WorkspaceName>
+
+  <project>
+    <PathAndName>.\ADC\ADC_AnalogWatchdog\MDK-ARM\ADC_AnalogWatchdog.uvprojx</PathAndName>
+    <NodeIsActive>1</NodeIsActive>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\ADC\ADC_AnyChannel_ContinuousScan_DMA_Interrupt\MDK-ARM\ADC_AnyChannel_ContinuousScan_DMA_Interrupt.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\ADC\ADC_AnyChannel_ContinuousScan_DMA_Polling\MDK-ARM\ADC_AnyChannel_ContinuousScan_DMA_Polling.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\ADC\ADC_AnyChannel_ContinuousScan_Interrupt\MDK-ARM\ADC_AnyChannel_ContinuousScan_Interrupt.uvprojx</PathAndName>
+    <NodeIsExpanded>1</NodeIsExpanded>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\ADC\ADC_AnyChannel_ContinuousScan_Polling\MDK-ARM\ADC_AnyChannel_ContinuousScan_Polling.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\ADC\ADC_AnyChannel_OneCycleScan_DMA_Interrupt\MDK-ARM\ADC_AnyChannel_OneCycleScan_DMA_Interrupt.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\ADC\ADC_AnyChannel_OneCycleScan_DMA_Polling\MDK-ARM\ADC_AnyChannel_OneCycleScan_DMA_Polling.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\ADC\ADC_AnyChannel_OneCycleScan_Interrupt\MDK-ARM\ADC_AnyChannel_OneCycleScan_Interrupt.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\ADC\ADC_AnyChannel_OneCycleScan_Polling\MDK-ARM\ADC_AnyChannel_OneCycleScan_Polling.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\ADC\ADC_DifferentialConversion\MDK-ARM\ADC_DifferentialConversion.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\ADC\ADC_InjectionChannel_AutoInjection_ContinuousScan_Interrupt\MDK-ARM\ADC_InjectionChannel_AutoInjection_ContinuousScan_Interrupt.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\ADC\ADC_InjectionChannel_AutoInjection_ContinuousScan_Polling\MDK-ARM\ADC_InjectionChannel_AutoInjection_ContinuousScan_Polling.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\ADC\ADC_InjectionChannel_AutoInjection_OneCycleScan_Interrupt\MDK-ARM\ADC_InjectionChannel_AutoInjection_OneCycleScan_Interrupt.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\ADC\ADC_InjectionChannel_AutoInjection_OneCycleScan_Polling\MDK-ARM\ADC_InjectionChannel_AutoInjection_OneCycleScan_Polling.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\ADC\ADC_InjectionChannel_Interrupt\MDK-ARM\ADC_InjectionChannel_Interrupt.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\ADC\ADC_InjectionChannel_Polling\MDK-ARM\ADC_InjectionChannel_Polling.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\ADC\ADC_InternalTemperatureSensor\MDK-ARM\ADC_InternalTemperatureSensor.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\ADC\ADC_InternalVoltageSensor\MDK-ARM\ADC_InternalVoltageSensor.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\ADC\ADC_NormalChannel_ContinuousScan_DMA_Interrupt\MDK-ARM\ADC_NormalChannel_ContinuousScan_DMA_Interrupt.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\ADC\ADC_NormalChannel_ContinuousScan_DMA_Polling\MDK-ARM\ADC_NormalChannel_ContinuousScan_DMA_Polling.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\ADC\ADC_NormalChannel_OneCycleScan_DMA_Interrupt\MDK-ARM\ADC_NormalChannel_OneCycleScan_DMA_Interrupt.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\ADC\ADC_NormalChannel_OneCycleScan_DMA_Polling\MDK-ARM\ADC_NormalChannel_OneCycleScan_DMA_Polling.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\ADC\ADC_NormalChannel_OneCycleScan_Interrupt\MDK-ARM\ADC_NormalChannel_OneCycleScan_Interrupt.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\ADC\ADC_NormalChannel_OneCycleScan_Polling\MDK-ARM\ADC_NormalChannel_OneCycleScan_Polling.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\ADC\ADC_NormalChannel_SingleConversion_Interrupt\MDK-ARM\ADC_NormalChannel_SingleConversion_Interrupt.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\ADC\ADC_NormalChannel_SingleConversion_Polling\MDK-ARM\ADC_NormalChannel_SingleConversion_Polling.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\ADC\ADC_PseudoDifferentialConversion\MDK-ARM\ADC_PseudoDifferentialConversion.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\BKP\BKP_Base\MDK-ARM\BKP_Base.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\BKP\BKP_TamperDetection\MDK-ARM\BKP_TamperDetection.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\COMP\COMP_Interrupt\MDK-ARM\COMP_Interrupt.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\COMP\COMP_Polling\MDK-ARM\COMP_Polling.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\CORDIC\CORDIC_ATAN\MDK-ARM\CORDIC_ATAN.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\CORDIC\CORDIC_SIN_COS\MDK-ARM\CORDIC_SIN_COS.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\CRC_POLY\CRC_POLY_Calculation\MDK-ARM\CRC_POLY_Calculation.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\DAC\DAC_DMA\MDK-ARM\DAC_DMA.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\DAC\DAC_NoiseWave\MDK-ARM\DAC_NoiseWave.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\DAC\DAC_OutputVolgate\MDK-ARM\DAC_OutputVolgate.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\DAC\DAC_TriangleWave\MDK-ARM\DAC_TriangleWave.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\DBG\DBG_TIM_Stop\MDK-ARM\DBG_TIM_Stop.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\DMA\DMA_MemoryToMemory\MDK-ARM\DMA_MemoryToMemory.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\EXTI\EXTI_Interrupt\MDK-ARM\EXTI_Interrupt.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\FLASH\FLASH_DataArea_Erase_Program\MDK-ARM\FLASH_DataArea_Erase_Program.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\FLASH\FLASH_MainFlash_Erase_Program\MDK-ARM\FLASH_MainFlash_Erase_Program.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\FLASH\FLASH_MainFlash_ReadProtection\MDK-ARM\FLASH_MainFlash_ReadProtection.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\FLASH\FLASH_OptionByte_Erase_Program\MDK-ARM\FLASH_OptionByte_Erase_Program.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\FLASH\FLASH_SimulateEEPROM\MDK-ARM\FLASH_SimulateEEPROM.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\FlexCAN\FlexCAN_FD_FIFO_Interrupt\MDK-ARM\FlexCAN_FD_FIFO_Interrupt.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\FlexCAN\FlexCAN_FD_Interrupt\MDK-ARM\FlexCAN_FD_Interrupt.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\FlexCAN\FlexCAN_FIFO_Interrupt\MDK-ARM\FlexCAN_FIFO_Interrupt.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\FlexCAN\FlexCAN_Interrupt\MDK-ARM\FlexCAN_Interrupt.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\FlexCAN\FlexCAN_Polling\MDK-ARM\FlexCAN_Polling.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\GPIO\GPIO_KEY_Input\MDK-ARM\GPIO_KEY_Input.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\GPIO\GPIO_LED_Toggle\MDK-ARM\GPIO_LED_Toggle.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\GPIO\GPIO_SWD_Remap\MDK-ARM\GPIO_SWD_Remap.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\I2C\I2C_Master_DMA_Interrupt\MDK-ARM\I2C_Master_DMA_Interrupt.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\I2C\I2C_Master_EEPROM_DMA_Interrupt\MDK-ARM\I2C_Master_EEPROM_DMA_Interrupt.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\I2C\I2C_Master_EEPROM_DMA_Polling\MDK-ARM\I2C_Master_EEPROM_DMA_Polling.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\I2C\I2C_Master_EEPROM_Interrupt\MDK-ARM\I2C_Master_EEPROM_Interrupt.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\I2C\I2C_Master_EEPROM_Polling\MDK-ARM\I2C_Master_EEPROM_Polling.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\I2C\I2C_Master_Interrupt\MDK-ARM\I2C_Master_Interrupt.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\I2C\I2C_Master_Polling\MDK-ARM\I2C_Master_Polling.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\I2C\I2C_Master_SimulateWithGPIO\MDK-ARM\I2C_Master_SimulateWithGPIO.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\I2C\I2C_Slave_Interrupt\MDK-ARM\I2C_Slave_Interrupt.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\I2C\I2C_Slave_MultipleAddress\MDK-ARM\I2C_Slave_MultipleAddress.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\I2C\I2C_Slave_Polling\MDK-ARM\I2C_Slave_Polling.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\IWDG\IWDG_Interrupt\MDK-ARM\IWDG_Interrupt.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\IWDG\IWDG_SystemMonitor\MDK-ARM\IWDG_SystemMonitor.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\LPTIM\LPTIM_PWM_Output\MDK-ARM\LPTIM_PWM_Output.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\LPTIM\LPTIM_TimeBase\MDK-ARM\LPTIM_TimeBase.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\LPTIM\LPTIM_Timeout\MDK-ARM\LPTIM_Timeout.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\LPTIM\LPTIM_Trigger\MDK-ARM\LPTIM_Trigger.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\LPUART\LPUART_DMA_Interrupt\MDK-ARM\LPUART_DMA_Interrupt.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\LPUART\LPUART_Interrupt\MDK-ARM\LPUART_Interrupt.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\LPUART\LPUART_Polling\MDK-ARM\LPUART_Polling.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\MDS\MDS_ADC_EXTI_Trigger\MDK-ARM\MDS_ADC_EXTI_Trigger.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\MDS\MDS_ADC_InjectionChannel_EXTI_Trigger\MDK-ARM\MDS_ADC_InjectionChannel_EXTI_Trigger.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\MDS\MDS_ADC_InjectionChannel_Software_Trigger\MDK-ARM\MDS_ADC_InjectionChannel_Software_Trigger.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\MDS\MDS_ADC_InjectionChannel_TIM_CC_Trigger\MDK-ARM\MDS_ADC_InjectionChannel_TIM_CC_Trigger.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\MDS\MDS_ADC_InjectionChannel_TIM_TRGO_Trigger\MDK-ARM\MDS_ADC_InjectionChannel_TIM_TRGO_Trigger.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\MDS\MDS_ADC_Software_Trigger\MDK-ARM\MDS_ADC_Software_Trigger.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\MDS\MDS_ADC_TIM_CC_Trigger\MDK-ARM\MDS_ADC_TIM_CC_Trigger.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\MDS\MDS_ADC_TIM_TRGO_Trigger\MDK-ARM\MDS_ADC_TIM_TRGO_Trigger.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\MDS\MDS_DAC_EXTI_Trigger\MDK-ARM\MDS_DAC_EXTI_Trigger.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\MDS\MDS_DAC_Software_Trigger\MDK-ARM\MDS_DAC_Software_Trigger.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\MDS\MDS_DAC_TIM_CC_Trigger\MDK-ARM\MDS_DAC_TIM_CC_Trigger.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\MDS\MDS_DAC_TIM_TRGO_Trigger\MDK-ARM\MDS_DAC_TIM_TRGO_Trigger.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\MindPWM\MindPWM_PWM_Output\MDK-ARM\MindPWM_PWM_Output.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\OPAMP\OPAMP_Base\MDK-ARM\OPAMP_Base.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\PWR\PWR_DeepStop_COMP_Wakeup\MDK-ARM\PWR_DeepStop_COMP_Wakeup.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\PWR\PWR_DeepStop_EXTI_Wakeup\MDK-ARM\PWR_DeepStop_EXTI_Wakeup.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\PWR\PWR_DeepStop_IWDG_Wakeup\MDK-ARM\PWR_DeepStop_IWDG_Wakeup.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\PWR\PWR_DeepStop_LPTIM_Wakeup\MDK-ARM\PWR_DeepStop_LPTIM_Wakeup.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\PWR\PWR_DeepStop_LPUART_Wakeup\MDK-ARM\PWR_DeepStop_LPUART_Wakeup.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\PWR\PWR_DeepStop_RTC_Wakeup\MDK-ARM\PWR_DeepStop_RTC_Wakeup.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\PWR\PWR_LowPowerSleep_WFE_Wakeup\MDK-ARM\PWR_LowPowerSleep_WFE_Wakeup.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\PWR\PWR_LowPowerSleep_WFI_Wakeup\MDK-ARM\PWR_LowPowerSleep_WFI_Wakeup.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\PWR\PWR_Sleep_WFE_Wakeup\MDK-ARM\PWR_Sleep_WFE_Wakeup.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\PWR\PWR_Sleep_WFI_Wakeup\MDK-ARM\PWR_Sleep_WFI_Wakeup.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\PWR\PWR_Standby_RTC_Wakeup\MDK-ARM\PWR_Standby_RTC_Wakeup.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\PWR\PWR_Standby_WKUP_Wakeup\MDK-ARM\PWR_Standby_WKUP_Wakeup.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\PWR\PWR_Stop_COMP_Wakeup\MDK-ARM\PWR_Stop_COMP_Wakeup.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\PWR\PWR_Stop_EXTI_Wakeup\MDK-ARM\PWR_Stop_EXTI_Wakeup.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\PWR\PWR_Stop_IWDG_Wakeup\MDK-ARM\PWR_Stop_IWDG_Wakeup.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\PWR\PWR_Stop_LPTIM_Wakeup\MDK-ARM\PWR_Stop_LPTIM_Wakeup.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\PWR\PWR_Stop_LPUART_Wakeup\MDK-ARM\PWR_Stop_LPUART_Wakeup.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\PWR\PWR_Stop_RTC_Wakeup\MDK-ARM\PWR_Stop_RTC_Wakeup.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\QSPI\QSPI_FLASH_Polling\MDK-ARM\QSPI_FLASH_Polling.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\RCC\RCC_GetResetReason\MDK-ARM\RCC_GetResetReason.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\RCC\RCC_MCO\MDK-ARM\RCC_MCO.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\RTC\RTC_Alarm\MDK-ARM\RTC_Alarm.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\RTC\RTC_Calendar\MDK-ARM\RTC_Calendar.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\RTC\RTC_Millisecond\MDK-ARM\RTC_Millisecond.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\RTC\RTC_Second\MDK-ARM\RTC_Second.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\SPI\SPI_Master_DMA_Interrupt\MDK-ARM\SPI_Master_DMA_Interrupt.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\SPI\SPI_Master_FLASH_DMA_Interrupt\MDK-ARM\SPI_Master_FLASH_DMA_Interrupt.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\SPI\SPI_Master_FLASH_DMA_Polling\MDK-ARM\SPI_Master_FLASH_DMA_Polling.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\SPI\SPI_Master_FLASH_Interrupt\MDK-ARM\SPI_Master_FLASH_Interrupt.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\SPI\SPI_Master_FLASH_Polling\MDK-ARM\SPI_Master_FLASH_Polling.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\SPI\SPI_Master_Interrupt\MDK-ARM\SPI_Master_Interrupt.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\SPI\SPI_Master_Polling\MDK-ARM\SPI_Master_Polling.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\SPI\SPI_Master_SimulateWithGPIO\MDK-ARM\SPI_Master_SimulateWithGPIO.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\SPI\SPI_Slave_DMA_Interrupt\MDK-ARM\SPI_Slave_DMA_Interrupt.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\SPI\SPI_Slave_Interrupt\MDK-ARM\SPI_Slave_Interrupt.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\SPI\SPI_Slave_Polling\MDK-ARM\SPI_Slave_Polling.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\SYSCFG\SYSCFG_PVD_Interrupt\MDK-ARM\SYSCFG_PVD_Interrupt.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\SYSCFG\SYSCFG_PVD_Polling\MDK-ARM\SYSCFG_PVD_Polling.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\TIM1_8\TIM1_8_Encoder\MDK-ARM\TIM1_8_Encoder.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\TIM1_8\TIM1_8_Hall\MDK-ARM\TIM1_8_Hall.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\TIM1_8\TIM1_8_InputCapture\MDK-ARM\TIM1_8_InputCapture.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\TIM1_8\TIM1_8_OnePluseOutput\MDK-ARM\TIM1_8_OnePluseOutput.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\TIM1_8\TIM1_8_PWM_6StepOutput_DeadTime_Break\MDK-ARM\TIM1_8_PWM_6StepOutput_DeadTime_Break.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\TIM1_8\TIM1_8_PWM_InputCapture\MDK-ARM\TIM1_8_PWM_InputCapture.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\TIM1_8\TIM1_8_PWM_Output\MDK-ARM\TIM1_8_PWM_Output.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\TIM1_8\TIM1_8_PWM_PhaseShift\MDK-ARM\TIM1_8_PWM_PhaseShift.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\TIM1_8\TIM1_8_Synchronization\MDK-ARM\TIM1_8_Synchronization.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\TIM1_8\TIM1_8_TimeBase\MDK-ARM\TIM1_8_TimeBase.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\TIM2_5\TIM2_5_TimeBase\MDK-ARM\TIM2_5_TimeBase.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\TIM3_4\TIM3_4_TimeBase\MDK-ARM\TIM3_4_TimeBase.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\TIM6_7\TIM6_7_TimeBase\MDK-ARM\TIM6_7_TimeBase.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\UID\UID_ReadUID\MDK-ARM\UID_ReadUID.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\USART\USART_9BitDataCommunication\MDK-ARM\USART_9BitDataCommunication.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\USART\USART_DMA_Interrupt\MDK-ARM\USART_DMA_Interrupt.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\USART\USART_DMA_Polling\MDK-ARM\USART_DMA_Polling.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\USART\USART_Interrupt\MDK-ARM\USART_Interrupt.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\USART\USART_Polling\MDK-ARM\USART_Polling.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\USART\USART_SingleWireHalfDuplexCommunication\MDK-ARM\USART_SingleWireHalfDuplexCommunication.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\WWDG\WWDG_Interrupt\MDK-ARM\WWDG_Interrupt.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+  <project>
+    <PathAndName>.\WWDG\WWDG_SystemMonitor\MDK-ARM\WWDG_SystemMonitor.uvprojx</PathAndName>
+    <NodeIsCheckedInBatchBuild>1</NodeIsCheckedInBatchBuild>
+  </project>
+
+</ProjectWorkspace>

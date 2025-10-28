@@ -1,0 +1,84 @@
+T3058 000:181.780   SEGGER J-Link V7.52c Log File
+T3058 000:181.907   DLL Compiled: Aug 10 2021 17:30:02
+T3058 000:181.916   Logging started @ 2024-11-11 05:32
+T3058 000:181.923 - 181.934ms
+T3058 000:181.945 JLINK_SetWarnOutHandler(...)
+T3058 000:181.957 - 0.015ms
+T3058 000:181.965 JLINK_OpenEx(...)
+T3058 000:191.802   Firmware: J-Link V9 compiled May  7 2021 16:26:12
+T3058 000:192.245   Firmware: J-Link V9 compiled May  7 2021 16:26:12
+T3058 000:192.385   Decompressing FW timestamp took 105 us
+T3058 000:199.901   Hardware: V9.20
+T3058 000:199.945   S/N: 59800866
+T3058 000:199.961   OEM: SEGGER
+T3058 000:199.973   Feature(s): RDI, GDB, FlashDL, FlashBP, JFlash
+T3058 000:201.376   TELNET listener socket opened on port 19021
+T3058 000:201.631   WEBSRV Starting webserver
+T3058 000:201.880   WEBSRV Webserver running on local port 19080
+T3058 000:206.233 - 24.274ms returns "O.K."
+T3058 000:206.254 JLINK_GetEmuCaps()
+T3058 000:206.257 - 0.004ms returns 0xB9FF7BBF
+T3058 000:206.266 JLINK_TIF_GetAvailable(...)
+T3058 000:206.585 - 0.324ms
+T3058 000:206.594 JLINK_SetErrorOutHandler(...)
+T3058 000:206.597 - 0.004ms
+T3058 000:206.614 JLINK_ExecCommand("ProjectFile = "F:\MM32F5370\Samples\LibSamples\SYSCFG\SYSCFG_PVD_Polling\MDK-ARM\JLinkSettings.ini"", ...). 
+T3058 000:213.991   Ref file found at: C:\Keil_v5\ARM\Segger\JLinkDevices.ref
+T3058 000:214.098   XML referenced by ref file: C:\Program Files\SEGGER\JLink\JLinkDevices.xml
+T3058 000:214.800   C:\Program Files\SEGGER\JLink\JLinkDevices.xml evaluated successfully.
+T3058 000:241.122 - 34.514ms returns 0x00
+T3058 000:241.156 JLINK_ExecCommand("Device = MM32F5375G8PV", ...). 
+T3058 000:241.333   Looking for J-Link GUI Server exe at: C:\Keil_v5\ARM\Segger\JLinkGUIServer.exe
+T3058 000:241.389   Looking for J-Link GUI Server exe at: C:\Program Files\SEGGER\JLink\JLinkGUIServer.exe
+T3058 000:241.422   Forking J-Link GUI Server: C:\Program Files\SEGGER\JLink\JLinkGUIServer.exe
+T3058 000:462.446   J-Link GUI Server info: "J-Link GUI server V7.52c "
+T3058 003:223.477 - 2982.361ms returns 0xFFFFFFFF
+T3058 003:223.541 JLINK_ExecCommand("DisableConnectionTimeout", ...). 
+T3058 003:223.547 - 0.002ms returns 0x01
+T3058 003:223.551 JLINK_GetHardwareVersion()
+T3058 003:223.563 - 0.013ms returns 92000
+T3058 003:223.573 JLINK_GetDLLVersion()
+T3058 003:223.575 - 0.004ms returns 75203
+T3058 003:224.278 JLINK_GetOEMString(...)
+T3058 003:224.830 JLINK_GetFirmwareString(...)
+T3058 003:224.840 - 0.010ms
+T3058 003:224.846 JLINK_GetDLLVersion()
+T3058 003:224.849 - 0.004ms returns 75203
+T3058 003:224.853 JLINK_GetCompileDateTime()
+T3058 003:224.856 - 0.004ms
+T3058 003:224.860 JLINK_GetFirmwareString(...)
+T3058 003:224.863 - 0.004ms
+T3058 003:224.867 JLINK_GetHardwareVersion()
+T3058 003:224.871 - 0.005ms returns 92000
+T3058 003:224.875 JLINK_GetSN()
+T3058 003:224.878 - 0.004ms returns 59800866
+T3058 003:224.881 JLINK_GetOEMString(...)
+T3058 003:224.886 JLINK_TIF_Select(JLINKARM_TIF_SWD)
+T3058 003:225.693 - 0.812ms returns 0x00
+T3058 003:225.703 JLINK_HasError()
+T3058 003:225.713 JLINK_SetSpeed(5000)
+T3058 003:225.845 - 0.138ms
+T3058 003:226.764 JLINK_HasError()
+T3058 003:226.773 JLINK_SetResetType(JLINKARM_RESET_TYPE_NORMAL)
+T3058 003:226.776 - 0.004ms returns JLINKARM_RESET_TYPE_NORMAL
+T3058 003:226.781 JLINK_Reset()
+T3058 003:226.983   
+  ***** Error: 
+T3058 003:226.991   No CPU core or target device has been selected. Please make sure at least the core J-Link shall connect to, is selected.
+T3058 003:226.995 - 0.215ms
+T3058 003:227.002 JLINK_GetId()
+T3058 003:227.179   
+  ***** Error: 
+T3058 003:227.184   No CPU core or target device has been selected. Please make sure at least the core J-Link shall connect to, is selected.
+T3058 003:227.188 - 0.187ms returns 0x00000000
+T3058 003:227.197 JLINK_GetId()
+T3058 003:227.465   
+  ***** Error: 
+T3058 003:227.470   No CPU core or target device has been selected. Please make sure at least the core J-Link shall connect to, is selected.
+T3058 003:227.474 - 0.278ms returns 0x00000000
+T3058 003:232.093 JLINK_GetFirmwareString(...)
+T3058 003:232.133 - 0.043ms
+T3058 003:879.067 JLINK_Close()
+T3058 003:895.449 - 16.394ms
+T3058 003:895.463   
+T3058 003:895.466   Closed
